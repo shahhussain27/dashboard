@@ -497,12 +497,12 @@ export default function DashboardPage() {
         <Dialog open={loading} onOpenChange={setLoading}>
           <DialogContent className="max-w-xl [&>button:last-child]:hidden">
             <DialogHeader className="flex justify-center items-center">
-              <Image
+              {/* <Image
                 src="/Image/logo.png"
                 alt="logo"
                 height={100}
                 width={100}
-              />
+              /> */}
               <DialogTitle>Fetching Data...</DialogTitle>
             </DialogHeader>
 
@@ -517,12 +517,12 @@ export default function DashboardPage() {
         <Dialog open={error} onOpenChange={setError}>
           <DialogContent className="max-w-xl [&>button:last-child]:hidden">
             <DialogHeader className="flex justify-center items-center">
-              <Image
+              {/* <Image
                 src="/Image/logo.png"
                 alt="logo"
                 height={100}
                 width={100}
-              />
+              /> */}
               <DialogTitle>Failed to Load Dashboard</DialogTitle>
               <DialogDescription>{error}</DialogDescription>
             </DialogHeader>
