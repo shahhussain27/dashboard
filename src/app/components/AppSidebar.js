@@ -73,7 +73,7 @@ export default function AppSidebar() {
         
         {/* Logo */}
         <div className="flex justify-left px-4 pt-2">
-          <Image src={Logo} alt="Logo" width={100} height={100} />
+          {/* <Image src={Logo} alt="Logo" width={100} height={100} /> */}
         </div>
 
         <SidebarGroup>

@@ -117,7 +117,8 @@ export default function LoginPage() {
       <Card className="w-full max-w-sm bg-white shadow-md p-6">
         <CardHeader className="flex flex-col justify-center items-center gap-4">
           {" "}
-          <Image src="/Image/logo.png" alt="logo" width={100} height={100} />
+          {/* <Image src="/Image/logo.png" alt="logo" width={100} height={100} /> */}
+          <h2></h2>
           <CardTitle className="text-2xl font-bold mb-4 text-center">
             Login
           </CardTitle>
